@@ -16,8 +16,17 @@ Building Financial Systems, Data Analytics Solutions & Applied AI Workflows
 ### About Me
 
 - Pursuing **Bachelor of Science in Financial Technology (BS FinTech)** at **FAST-NUCES Karachi**
+- Former **Finance Intern at Siemens Energy Pakistan** (`SE GT SV – FIN`), with hands-on exposure to corporate finance and enterprise operations
 - Focused on the intersection of **financial systems engineering**, **relational databases**, **econometric & business data analytics**, and **AI-driven automation**
 - Interested in **FinTech engineering, Data Analytics / BI, Digital Banking Infrastructure, and Quantitative Finance**
+
+---
+
+### Experience
+
+**Finance Intern — Siemens Energy Pakistan (Private) Limited**
+*SE GT SV – Finance Department · Karachi, Pakistan · Jul 2026 – Aug 2026*
+- Completed the **Siemens Energy Internship Program** within the Finance division (`SE GT SV – FIN`), applying financial technology and analytical skills in a multinational energy enterprise environment.
 
 ---
 

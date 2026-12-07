@@ -5,6 +5,7 @@
 **BS FinTech Student at FAST-NUCES Karachi**
 Building Financial Systems, Data Analytics Solutions & Applied AI Workflows
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-sameed--fintech--portfolio.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://sameed-fintech-portfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-sameedurrehman67--ops-181717?style=flat-square&logo=github)](https://github.com/sameedurrehman67-ops)
 [![Email](https://img.shields.io/badge/Email-sameedurrehman67%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sameedurrehman67@gmail.com)
 [![Location](https://img.shields.io/badge/Karachi%2C%20Pakistan-0F766E?style=flat-square&logo=googlemaps&logoColor=white)](#)

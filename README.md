@@ -26,7 +26,9 @@ Building Financial Systems, Data Analytics Solutions & Applied AI Workflows
 
 **Finance Intern — Siemens Energy Pakistan (Private) Limited**
 *SE GT SV – Finance Department · Karachi, Pakistan · Jul 2026 – Aug 2026*
-- Completed the **Siemens Energy Internship Program** within the Finance division (`SE GT SV – FIN`), applying financial technology and analytical skills in a multinational energy enterprise environment.
+- Gained hands-on exposure to **corporate financial reporting** and **end-to-end enterprise business processes** within a multinational energy organization.
+- Attended **SAP workshops** and learned practical **ERP workflows** used across finance and operations teams.
+- Observed and studied **procurement lifecycles** and cross-departmental finance operations from requisition through settlement.
 
 ---
 
@@ -59,7 +61,7 @@ Building Financial Systems, Data Analytics Solutions & Applied AI Workflows
 ![Stata](https://img.shields.io/badge/Stata-1A5F91?style=flat-square)
 
 **Finance & Engineering Practices**
-`Financial Statement Analysis` · `Digital Banking & KYC` · `Econometrics (OLS / Clustering)` · `3NF Database Design` · `Automated Testing (Pytest)` · `Git & GitHub`
+`Financial Statement Analysis` · `Digital Banking & KYC` · `SAP & ERP Workflows` · `Procurement & Financial Reporting` · `Econometrics (OLS / Clustering)` · `3NF Database Design` · `Automated Testing (Pytest)` · `Git & GitHub`
 
 ---
 
